@@ -1,0 +1,31 @@
+/* Simple responsive styling */
+:root{--primary:#0b6efd;--muted:#6c757d;--bg:#f4f6f8}
+*{box-sizing:border-box}html,body{height:100%;margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:#111}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.header{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+/*.logo{font-weight:700;font-size:1.25rem;color:var(--primary)}*/
+.nav a{margin-left:12px;text-decoration:none;color:var(--muted)}
+.hero{display:flex;gap:30px;align-items:center;padding:40px 0}
+.card{background:#fff;border-radius:10px;box-shadow:0 6px 18px rgba(19,21,26,0.06);padding:20px}
+.hero-left{flex:1}
+.hero-right{flex:1}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;text-decoration:none}
+.btn-primary{background:var(--primary);color:#fff}
+.form{background:#fff;padding:20px;border-radius:10px}
+.form .form-group{margin-bottom:12px}
+label{display:block;margin-bottom:6px;font-weight:600}
+input[type=text],input[type=email],input[type=password],textarea,select{width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px}
+.row{display:flex;gap:16px}
+.col{flex:1}
+.footer{padding:20px 0;text-align:center;color:var(--muted)}
+
+
+/* dashboard */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.hero{flex-direction:column}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.nav a{display:none}}
+
+
+/* small tweaks */
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:8px;border-bottom:1px solid #f0f0f0}
